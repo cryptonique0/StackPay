@@ -1,4 +1,5 @@
 import "./globals.css";
+import { ThemeProvider } from "../lib/ThemeContext.jsx";
 
 export const metadata = {
   title: "StackPay",
@@ -8,7 +9,11 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        <ThemeProvider>
+          {children}
+        </ThemeProvider>
+      </body>
     </html>
   );
 }

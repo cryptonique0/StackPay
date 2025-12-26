@@ -2,7 +2,29 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Light theme defaults */
 body {
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+/* Dark theme overrides */
+.dark body {
   background-color: #0f172a;
-  color: white;
+  color: #f8fafc;
+}
+
+.animate-slide-in {
+  animation: slide-in 200ms ease-out;
+}
+
+@keyframes slide-in {
+  from {
+    transform: translateY(-8px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
 }
